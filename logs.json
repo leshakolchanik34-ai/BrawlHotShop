@@ -1,0 +1,25 @@
+{
+  "sales": [
+    {
+      "user_id": 7493600596,
+      "tag": "2ULGVLGLY",
+      "price_uah": 2622,
+      "email": "leshakolchanik34+1784640227@gmail.com",
+      "time": "2026-07-21 16:23:52"
+    },
+    {
+      "user_id": 7597088416,
+      "tag": "2ULGVLGLY",
+      "price_uah": 2622,
+      "email": "leshakolchanik34+1784640427@gmail.com",
+      "time": "2026-07-21 16:27:14"
+    },
+    {
+      "user_id": 6545223845,
+      "tag": "2ULGVLGLY",
+      "price_uah": 2622,
+      "email": "leshakolchanik34+1784643066@gmail.com",
+      "time": "2026-07-21 17:11:24"
+    }
+  ]
+}
